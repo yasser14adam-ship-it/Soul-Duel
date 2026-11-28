@@ -147,13 +147,13 @@ window.SD_FIREBASE={
   appId:'1:149159923462:web:2a27f60163e3a461331887'
 };
 // Your website address, used for flex links. Example: 'https://yourname.github.io/soulduel/'
-window.SD_SITE='';
+window.SD_SITE='https://yasser14adam-ship-it.github.io/Soul-Duel/';
 </script>
 <script>
 (function(){
 const CFG=window.SD_FIREBASE||{};
 const $=id=>document.getElementById(id);
-const TOTAL_ITEMS=28;
+const TOTAL_ITEMS=56;
 let auth=null,db=null,mode='login';
 (function stars(){const s=$('stars');for(let i=0;i<40;i++){const e=document.createElement('i');e.style.left=Math.random()*100+'%';e.style.top=Math.random()*100+'%';e.style.animationDelay=(Math.random()*3)+'s';if(i%7===0){e.style.background='#ffd23a'}s.appendChild(e)}})();
 function msg(t,bad){const m=$('msg');m.textContent=t||'';m.className=bad?'bad':(t?'ok':'')}
